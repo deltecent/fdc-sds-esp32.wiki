@@ -4,7 +4,7 @@ Disk images and other files are stored on a microSD card. Before powering on the
 
 ## Accessing the Command Line ##
 
-Attach the USB cable to your computer and the ESP32. Using a terminal emulation program such as TeraTerm, connect to the serial port at 115.2K. Pressing ENTER on your keyboard should present you with the `ESP FDC+>` command prompt. Enter `?` to see a list of commands.
+Attach the USB cable to your computer and the ESP32. Using a terminal emulation program such as `TeraTerm` on Windows or `Serial` on Mac, connect to the serial port at 115.2K. Pressing ENTER on your keyboard should present you with the `ESP FDC+>` command prompt. Enter `?` to see a list of commands.
 
 ## Connecting to WiFi (Optional) ##
 
