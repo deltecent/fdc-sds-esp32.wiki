@@ -6,9 +6,9 @@ Disk images and other files are stored on a microSD card. Before powering on the
 
 Attach the USB cable to your computer and the ESP32. Using a terminal emulation program such as TeraTerm, connect to the serial port at 115.2K. Pressing ENTER on your keyboard should present you with the `ESP FDC+>` command prompt. Enter `?` to see a list of commands.
 
-## Connecting to WiFi ##
+## Connecting to WiFi (Optional) ##
 
-The ESP32-FDC-SDS may be connected to your WiFi network by entering the following commands:
+The ESP32-FDC-SDS may be connected to your WiFi network. Connecting the ESP32-FDC-SDS to your WiFi network allows you to access the command line through Telnet and manage files on the microSD card with an FTP client. Once connected to your WiFi network, the ESP32-FDC-SDS only needs power and no longer needs to be connected to your host computer. Connecting the ESP32-FDC-SDS to your WiFi network is done by entering the `ssid` and `pass` commands:
 
 ```
 ESP32 FDC+> ssid <enter the SSID for your wifi network>
