@@ -23,7 +23,7 @@ The status of your WiFi connection can be displayed at any time with the `wifi` 
 
 ## Connecting to the FDC+ ##
 
-Connect the ESP32-FDC-SDS to your FDC+ serial port using a straight 25-pin male to 9-pin female RS-232 cable. Verify that your FDC+ is configured to use the Serial Drive Server.
+Connect the ESP32-FDC-SDS (DTE) serial port to your FDC+ (DCE) serial port using a straight 25-pin male to 9-pin female RS-232 cable. Verify that your FDC+ is configured to use the Serial Drive Server.
 
 The ESP32-FDC-SDS baud rate must be set to match that of the FDC+ using the `baud` command:
 
