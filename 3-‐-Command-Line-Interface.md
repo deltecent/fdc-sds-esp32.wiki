@@ -24,3 +24,49 @@
 | WIPE | &nbsp; | &nbsp; | Wipe NVRAM configuration |
 | WIFI | &nbsp; | ON or OFF | No parameters: display WiFi status<br /><br />Turn WiFi ON of OFF |
 
+## Batch Files ##
+
+If a command is entered that is not one of the commands listed above, the system will search for a filename matching the entered commend with a `.BAT` extension. For example, if `BASIC50` was entered, the system would look for a file named `BASIC50.BAT` and execute the file if found:
+
+```
+ESP32 FDC+>mount
+Drive 0: cpm22b23-56k.dsk
+Drive 1: games.dsk
+Drive 2: [ NOT MOUNTED ]
+Drive 3: [ NOT MOUNTED ]
+* ESP32 FDC+>type basic50.bat
+mount 0 "Disk BASIC 5.0.dsk"
+unmount 1
+unmount 2
+unmount 3
+* ESP32 FDC+>basic50
+Drive 0: unmounted
+Drive 0: mounted as 'Disk BASIC 5.0.dsk's.
+* ESP32 FDC+>mount
+Drive 0: Disk BASIC 5.0.dsk
+Drive 1: [ NOT MOUNTED ]
+Drive 2: [ NOT MOUNTED ]
+Drive 3: [ NOT MOUNTED ]
+* ESP32 FDC+>
+```
+
+```
+ALTMON 1.3 
+*BOOT 
+MEMORY SIZE? 
+LINEPRINTER? Q
+HIGHEST DISK NUMBER? 1
+HOW MANY FILES? 2
+HOW MANY RANDOM FILES? 2
+
+40259 BYTES FREE
+ALTAIR BASIC 5.0 [14JUL78]
+[DISK EXTENDED VERSION]
+COPYRIGHT 1978 BY MITS INC.
+OK
+MOUNT 0
+OK
+FILES
+PIP       BOMBER    3DTTT     
+OK
+```
