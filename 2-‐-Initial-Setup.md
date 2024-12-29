@@ -19,7 +19,18 @@ Note: the `*` in front of the `ESP32 FDC+>` prompt indicates that your configura
 
 WiFi diagnostic information should display on your screen. The IP address of your ESP32-FDC-SDS should be displayed on the screen after successfully connecting to your WiFi network.
 
-The status of your WiFi connection can be displayed at any time with the `wifi` command.
+The status of your WiFi connection can be displayed at any time with the `wifi` command:
+
+```
+ESP32 FDC+>wifi
+WiFi Enabled
+
+WiFi SSID: ALPHA
+WiFi PASS: ******
+
+WiFi Status: Connected
+WiFi IP Address: 192.168.94.213
+```
 
 ## Connecting to the FDC+ ##
 
