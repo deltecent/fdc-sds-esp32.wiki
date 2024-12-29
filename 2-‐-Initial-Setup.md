@@ -40,7 +40,24 @@ The ESP32-FDC-SDS baud rate must be set to match that of the FDC+ using the `bau
 
 `* ESP32 FDC+>baud 403200`
 
-Power on your S100 system. The ESP32 blue LED should start flashing which indicates valid data is being received from the FDC+. If the blue LED does not flash, verify you have the correct baud rate and correct cable. You may also use the `status` command to display FDC+ communication diagnostic information.
+Power on your S100 system. The ESP32 blue LED should start flashing which indicates valid data is being received from the FDC+. If the blue LED does not flash, verify you have the correct baud rate and correct cable. You may also use the `stats` command to display FDC+ communication diagnostic information:
+
+```
+ESP32 FDC+>stats
+FDC+ Connection Status: Connected
+
+FDC+ Baud Rate: 460800 (460929)
+
+STAT: 00000182
+READ: 00000000
+WRIT: 00000000
+ERRS: 00000000
+TOUT: 00000000
+Last STAT : FF 00 0F 00
+Last READ : 
+Last WRIT : 
+Last Error: 
+```
 
 ## Save the Configuration ##
 
@@ -52,6 +69,63 @@ Configuration saved.
 ESP32 FDC+>
 ```
 
-Note: the `*` in front of the `FDC+>` prompt is no longer there indicating that your current configuration has been saved.
+Note: the `*` in front of the `ESP32 FDC+>` prompt is no longer there indicating that your current configuration has been saved.
+
+## Copy Disk Images to microSD Card ##
+
+Copy disk images to the microSD card by connecting the microSD card to your host computer or by using FTP.
+
+## Mount Disk Image ##
+
+Mount disk images to virtual drives 0 through 3:
+
+```
+* ESP32 FDC+>mount 0 cpm22b23-56k.dsk
+Drive 0: mounted as 'cpm22b23-56k.dsk's.
+* ESP32 FDC+>mount 1 games.dsk
+Drive 1: mounted as 'games.dsk's.
+* ESP32 FDC+>mount
+Drive 0: cpm22b23-56k.dsk
+Drive 1: games.dsk
+Drive 2: [ NOT MOUNTED ]
+Drive 3: [ NOT MOUNTED ]
+```
+
+Note: Use the `save` command to automatically mount the currently mounted drives at next boot.
 
 Your ESP32-FDC-SDS is now ready for use!
+
+```
+ALTMON 1.3 
+*BOOT 
+
+56K CP/M 2.2b v2.3
+For Altair 8" Floppy
+
+A>ls
+Name    Ext Bytes   Name    Ext Bytes   Name    Ext Bytes   Name    Ext Bytes
+ACOPY   COM    4K | LADDER  COM   40K | NSWP    COM   12K | SURVEY  COM    2K
+AFORMAT COM    4K | LADDER  DAT    2K | OTHELLO COM   12K | SYSGEN  COM    2K
+ASM     COM    8K | LOAD    COM    2K | PCGET   COM    2K | TICTAK  BAS    4K
+CRC     COM    4K | LS      COM    4K | PCPUT   COM    2K | VIEW    COM    2K
+DDT     COM    6K | LUNAR   BAS    4K | PIP     COM    8K | WM      COM   12K
+DUMP    COM    2K | M80     COM   20K | STARINS BAS    8K | WM      HLP    4K
+ED      COM    6K | MAC     COM   12K | STARTRK BAS   20K | XSUB    COM    2K
+IOBYTE  TXT    2K | MBASIC  COM   24K | STAT    COM    6K
+L80     COM   12K | MOVCPM8 COM   12K | SUBMIT  COM    4K
+34 File(s), occupying 270K of 296K total capacity
+25 directory entries and 26K bytes remain on A:
+A>ls b:
+Name    Ext Bytes   Name    Ext Bytes   Name    Ext Bytes   Name    Ext Bytes
+CATCHUM COM   30K | LADDER  DAT    2K | PCGET   COM    2K | SYSGEN  COM    2K
+CATCHUM DAT    2K | LS      COM    4K | PCPUT   COM    2K | TICTAK  BAS    4K
+CATCONF COM   22K | LUNAR   BAS    4K | PIP     COM    8K | VIEW    COM    2K
+CHASE   BAS    4K | MBASIC  COM   24K | STARINS BAS    8K | WM      COM   12K
+DUMP    COM    2K | MOVCPM  COM   12K | STARTRK BAS   20K | WM      HLP    4K
+LADCONF COM   22K | NSWP    COM   12K | STAT    COM    6K
+LADDER  COM   40K | OTHELLO COM   12K | SURVEY  COM    2K
+26 File(s), occupying 264K of 296K total capacity
+31 directory entries and 32K bytes remain on B:
+A>
+```
+
