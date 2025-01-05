@@ -1,10 +1,10 @@
 ## Overview ##
 
-The ESP32-FDC-SDS is a self-contained Serial Driver Server compatible with the [FDC+ Enhanced Floppy Disk Controller](https://deramp.com/fdc_plus.html) for the Altair 8800. The ESP32-FDC-SDS may also be used with systems that are compatible with the FDC+ protocol, without an FDC+, such as [Serial CP/M](https://deramp.com/downloads/altair/software/8_inch_floppy/CPM/CPM%202.2/Serial%20Disk%20CPM%202.2%20(thru%2088-2SIO)/) or [Serial FLEX](https://deramp.com/downloads/swtpc/software/FLEX/FLEX%20on%20MP-S%20(serial%20FLEX)/).
+The ESP32-FDC-SDS is a self-contained Serial Driver Server compatible with the [FDC+ Enhanced Floppy Disk Controller](https://deramp.com/fdc_plus.html) for the Altair 8800. The ESP32-FDC-SDS may also be used with systems that are compatible with the FDC+ protocol, without an FDC+, such as [Serial CP/M](https://deramp.com/downloads/altair/software/8_inch_floppy/CPM/CPM%202.2/Serial%20Disk%20CPM%202.2%20(thru%2088-2SIO)/), [Serial CP/M with 8MB disks](https://deramp.com/downloads/altair/software/8_inch_floppy/CPM/CPM%202.2/Serial%20Disk%208Mb%20CPM%202.2%20(thru%2088-2SIO)/), or [Serial FLEX](https://deramp.com/downloads/swtpc/software/FLEX/FLEX%20on%20MP-S%20(serial%20FLEX)/).
 
 The ESP32-FDC-SDS has both DE-9 and IDC-14 serial port connectors configured as DTE that can be plugged directly into the FDC+ serial port with straight cables. All FDC+ serial port speeds are supported.
 
-The ESP32-FDC-SDS has a simple DOS-like command line interface. Initial configuration is provided through the USB serial port.
+The ESP32-FDC-SDS has a simple DOS-like command line interface. Initial configuration is provided through the ESP32 USB serial port.
 
 The ESP32-FDC-SDS has a MicroSD card slot for storing disk images and other files.
 
