@@ -1,6 +1,6 @@
 ## Install the microSD card ##
 
-Disk images and other files are stored on a microSD card. Before powering on the ESP32-FDC-SDS, install a FAT formatted microSD card in the slot located under the ESP32 USB connector.
+Disk images and other files are stored on a microSD card (sample disk images can be found in `SDCARD` directory of the repository). Before powering on the ESP32-FDC-SDS, install a FAT formatted microSD card in the slot located under the ESP32 USB connector.
 
 ## Accessing the Command Line ##
 
