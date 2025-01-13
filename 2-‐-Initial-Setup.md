@@ -75,6 +75,12 @@ Note: the `*` in front of the `ESP32 FDC+>` prompt is no longer there indicating
 
 Copy disk images to the microSD card by connecting the microSD card to your host computer or by using FTP. Sample disk images can be found in `SDCARD` directory of the repository.
 
+## FTP Username and Password
+
+FTP Username: `fdc`  
+FTP Password: `fdc`
+FTP Hostname: `ESP32-FDC-SDS`
+
 ## Mount Disk Image ##
 
 Mount disk images to virtual drives 0 through 3:
