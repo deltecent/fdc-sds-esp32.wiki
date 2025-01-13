@@ -78,7 +78,7 @@ Copy disk images to the microSD card by connecting the microSD card to your host
 ## FTP Username and Password
 
 FTP Username: `fdc`  
-FTP Password: `fdc`
+FTP Password: `fdc`  
 FTP Hostname: `ESP32-FDC-SDS`
 
 ## Mount Disk Image ##
