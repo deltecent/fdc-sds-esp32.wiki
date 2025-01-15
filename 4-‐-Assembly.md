@@ -16,7 +16,7 @@
 ### Assembly ###
 
 1. Install Capacitors
-2. Install LEDs (optional)
+2. Install LEDs with short lead in square hole (optional)
 3. Install Resistor Network (optional)
 4. Install U1 ADM3202 or Socket (recommended)
 5. Install 5V Header (optional)
