@@ -18,5 +18,5 @@ All ESP32-FDC-SDS configuration can be saved in non-volatile storage.
 
 The cost of a fully-assembled ESP32-FDC-SDS is $55 which includes the board, ESP32, microSD, and shipping to the USA.
 
-To order, send $55 via PayPal to paypal@deltecent.com.
+To order, send $55 via PayPal to paypal at deltecent dot com.
 
