@@ -12,7 +12,7 @@ The ESP32-FDC-SDS can be connected to your WiFi network. If WiFi is enabled, the
 
 All ESP32-FDC-SDS configuration can be saved in non-volatile storage.
 
-## HOW TO ORDER ##
+## How to Order ##
 
 The cost of a fully-assembled ESP32-FDC-SDS is $55 which includes shipping to the USA.
 
