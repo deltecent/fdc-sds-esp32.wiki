@@ -26,7 +26,7 @@
 
 ## Batch Files ##
 
-If a command is entered that is not one of the intrinsic commands listed above, the system will search for a filename matching the entered command with a `.BAT` extension. For example, if `BASIC50` was entered, the system would look for a file named `BASIC50.BAT` and execute the file if found. If a file named `AUTOEXEC.BAT` is on the microSD card, that file will be executed automatically at boot.
+If a command is entered that is not one of the intrinsic commands listed above, the system will search for a filename matching the entered command with a `.BAT` extension. For example, if `BASIC50` was entered, the system would look for a file named `BASIC50.BAT` and execute the file if found. If a file named `AUTOEXEC.BAT` is on the microSD card, that file will be executed automatically when the device is booted.
 
 ```
 ESP32 FDC+>mount
