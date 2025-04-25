@@ -81,7 +81,7 @@ FTP Username: `fdc`
 FTP Password: `fdc`  
 FTP Hostname: `ESP32-FDC-SDS`
 
-Note: The FTP server on the ESP32 will only accept one FTP connection at a time. If your software defaults to using multiple connections, it will most likely fail to work.
+Note: The FTP server on the ESP32 will only accept one FTP connection at a time. If your software defaults to using multiple connections, it will most likely fail to work. Example of the multiple connection setting in FileZilla:
 
 ![Screen Shot 2025-04-25 at 4 47 12 PM](https://github.com/user-attachments/assets/2e388638-6615-4345-ad98-63d48d15a4ef)
 
