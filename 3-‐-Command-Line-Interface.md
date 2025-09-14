@@ -26,7 +26,7 @@
 
 ## Batch Files ##
 
-If a command is entered that is not one of the intrinsic commands listed above, the system will search for a filename matching the entered command with a `.BAT` extension. For example, if `BASIC50` was entered, the system would look for a file named `BASIC50.BAT` and execute the file if found. If a file named `AUTOEXEC.BAT` is on the microSD card, that file will be executed automatically when the device is booted.
+If a command is entered that is not one of the intrinsic commands listed above, the system will search for a filename matching the entered command with a `.BAT` extension. For example, if `BASIC5` was entered, the system would look for a file named `BASIC5.BAT` and execute the file if found. If a file named `AUTOEXEC.BAT` is on the microSD card, that file will be executed automatically when the device is booted.
 
 ```
 ESP32 FDC+>mount
@@ -34,20 +34,16 @@ Drive 0: cpm22b23-56k.dsk
 Drive 1: games.dsk
 Drive 2: [ NOT MOUNTED ]
 Drive 3: [ NOT MOUNTED ]
-* ESP32 FDC+>type basic50.bat
+* ESP32 FDC+>type basic5.bat
 mount 0 "Disk BASIC 5.0.dsk"
-unmount 1
-unmount 2
-unmount 3
-* ESP32 FDC+>basic50
+mount 1 "Games on 300-5-F.dsk"
+umount 2
+umount 3
+* ESP32 FDC+>basic5
 Drive 0: unmounted
-Drive 0: mounted as 'Disk BASIC 5.0.dsk's.
-* ESP32 FDC+>mount
-Drive 0: Disk BASIC 5.0.dsk
-Drive 1: [ NOT MOUNTED ]
-Drive 2: [ NOT MOUNTED ]
-Drive 3: [ NOT MOUNTED ]
-* ESP32 FDC+>
+Drive 0: mounted as 'Disk BASIC 5.0.dsk'.
+Drive 1: unmounted
+Drive 1: mounted as 'Games on 300-5-F.dsk'.
 ```
 
 ```
