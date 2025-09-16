@@ -83,7 +83,11 @@ FTP Hostname: `ESP32-FDC-SDS`
 
 Note: The FTP server on the ESP32 will only accept one FTP connection at a time. If your software defaults to using multiple connections, it will most likely fail to work. Example of the multiple connection setting in FileZilla:
 
-![Screen Shot 2025-04-25 at 4 47 12 PM](https://github.com/user-attachments/assets/2e388638-6615-4345-ad98-63d48d15a4ef)
+![FileZilla](https://github.com/user-attachments/assets/2e388638-6615-4345-ad98-63d48d15a4ef)
+
+WinSCP maximal number of transfers and use multiple connections:
+
+![WinSCP](https://github.com/user-attachments/assets/843f301d-dc3c-4b86-88b0-ce2aed504605)
 
 ## Mount Disk Image ##
 
@@ -138,4 +142,5 @@ LADDER  COM   40K | OTHELLO COM   12K | SURVEY  COM    2K
 31 directory entries and 32K bytes remain on B:
 A>
 ```
+
 
