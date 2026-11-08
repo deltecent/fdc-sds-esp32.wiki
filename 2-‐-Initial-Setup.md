@@ -13,6 +13,7 @@ The ESP32-FDC-SDS may be connected to your WiFi network. Connecting the ESP32-FD
 ```
 ESP32 FDC+> ssid <enter the SSID for your wifi network>
 * ESP32 FDC+> pass <enter the password for your WiFi network>
+* ESP32 FDC+> wifi on
 ```
 
 Note: the `*` in front of the `ESP32 FDC+>` prompt indicates that your configuration has changed.
